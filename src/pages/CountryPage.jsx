@@ -3,7 +3,7 @@ import {
   useNavigate,
 } from "react-router-dom";
 
-import useCountry from "../hooks/useCountry";
+import useCountry from "../hooks/useCountries";
 import "../styles/App.css";
 
 function CountryPage() {

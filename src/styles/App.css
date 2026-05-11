@@ -207,3 +207,34 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Favourite button */
+.fav-btn {
+  margin-top: 1rem;
+  align-self: flex-start;
+
+  background: none;
+  border: none;
+
+  cursor: pointer;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.5rem;
+
+  color: #666;
+
+  transition: color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.fav-btn:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Saved state */
+.fav-btn--saved {
+  color: #d62828;
+}
